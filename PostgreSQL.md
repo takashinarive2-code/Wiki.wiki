@@ -13,6 +13,7 @@ WHERE
 
 2. 外部キー削除用SQLを自動生成
 すべての外部キーを削除するSQL文は以下のようになります。
+
 `SELECT 
     'ALTER TABLE "' || tc.table_schema || '"."' || tc.table_name || 
     '" DROP CONSTRAINT "' || tc.constraint_name || '";'
